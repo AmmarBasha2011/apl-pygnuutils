@@ -1,20 +1,20 @@
 {
-  "name": "pygnuutils",
-  "package": "pygnuutils",
-  "version": "1.0.0",
-  "title": "مكتبة pygnuutils — مكتبة pygnuutils للغة APL للغة APL",
-  "description": "مكتبة pygnuutils للغة APL. كلمات عربية للغة APL تلف حزمة pygnuutils.",
-  "entry": "pygnuutils_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pygnuutils"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pygnuutils"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pygnuutils"
+ "name": "pygnuutils",
+ "package": "pygnuutils",
+ "version": "1.0.0",
+ "title": "مكتبة pygnuutils للغة APL",
+ "description": "مكتبة pygnuutils للغة APL. كلمات عربية للغة APL تلف حزمة pygnuutils.",
+ "entry": "pygnuutils_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pygnuutils"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pygnuutils"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pygnuutils"
 }
